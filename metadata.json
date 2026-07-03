@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Michelle Machado",
+  "description": "Landing page de vendas para advocacia trabalhista focada em Dano Moral Pré-Contratual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
